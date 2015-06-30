@@ -1,0 +1,14 @@
+#### [2015-June-30]
+* context menu icon will be changed according to selected file or files.
+
+#### [2015-June-29]
+* add context menu
+  * rename apk files with app label name + version
+  * check the apk on google play
+  * menu goto [project page](http://kkguo.github.io/apkshellext).
+
+#### [2015-June-26]
+* Rewrite a new APK parser, get resource fast from manifest.xml and resources.arsc without parsing the whole package, 10 times faster than oringinal way in Lteedee.ApkReader.
+* Add info tip handler.
+
+#### [Older History](https://github.com/kkguo/apkshellext/blob/master/README.md)
