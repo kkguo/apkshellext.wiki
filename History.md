@@ -1,3 +1,7 @@
+#### [2015-July-1]
+* If renaming an apk identical to exsiting one, will raise a message box.
+* If renaming an apk with same version number as existing apk but different version code, add version code into filename.
+
 #### [2015-June-30]
 * context menu icon will be changed according to selected file or files.
 
