@@ -1,3 +1,8 @@
+#### [2015-July-2] v0.1.1.194
+* Add setting window
+* Select whether add versionCode in the filename.
+* Add check new version feature.
+
 #### [2015-July-1]
 * If renaming an apk identical to exsiting one, will raise a message box.
 * If renaming an apk with same version number as existing apk but different version code, add version code into filename.
