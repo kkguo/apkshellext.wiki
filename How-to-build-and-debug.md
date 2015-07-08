@@ -28,9 +28,9 @@ git clone --recursive https://github.com/kkguo/apkshellext.git
 ```
 
 * Stepping the register process, you need to manually change the debug option, as C# express is not officially supporting this (but actually it does work)
-    * Close up VS express.
-    * open ApkShellext2.csproj.user with a text editor.
-    * un-comment 
+* Close up VS express.
+* open ApkShellext2.csproj.user with a text editor.
+* un-comment 
 ``` 
  <!-- Debug the registry process, please uncomment this part
 	<StartAction>Program</StartAction>
@@ -38,10 +38,10 @@ git clone --recursive https://github.com/kkguo/apkshellext.git
     <StartWorkingDirectory>C:\Users\guojin\Documents\Brews\ApkShellext2\ApkShellext2\bin\Debug\</StartWorkingDirectory>
     <StartArguments>/codebase apkshellext2.dll</StartArguments>  -->
 ```
-    * change the path according to your setting
-    * Open VS express **as administrator**
-    * set your break point
-    * Click Run button. 
+* change the path according to your setting
+* Open VS express **as administrator**
+* set your break point
+* Click Run button. 
 
 * Stepping the handlers
     * Build the whole project, if you cannot write into the dll, run restart_explorer.bat under bin/Debug
