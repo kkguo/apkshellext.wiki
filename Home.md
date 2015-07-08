@@ -1,4 +1,7 @@
 ## History
+#### [2015-July-8]
+* Remove local code of SharpShell & SharpZipLib, Use submodule instead. Submodules pointing to my own fork.
+
 #### [2015-July-2] v0.1.1.194
 * Add setting window
 * Select whether add versionCode in the filename.
