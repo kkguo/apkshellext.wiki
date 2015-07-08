@@ -7,7 +7,7 @@ git clone https://github.com/kkguo/apkshellext.git
 ```
 2. update submodule
 ```
-cd apkshellext
+cd apkshellext/ApkShellext2
 git submodule init
 git submodule update
 ```
