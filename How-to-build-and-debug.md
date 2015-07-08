@@ -1,7 +1,16 @@
 This project is build under VisualStudio Express 2013 for Desktop, you can download the tool on Microsoft.com for free.
 
 ### [How to Build]
-1. Clone or Download the latest code
+1. Clone the repository
+```
+git clone https://github.com/kkguo/apkshellext.git
+```
+2. update submodule
+```
+cd apkshellext
+git submodule init
+git submodule update
+```
 2. Start the project with VS express
 3. Create a key for yourself. see [MSDN](https://msdn.microsoft.com/en-us/library/6f05ezxy.aspx)
 4. Build the solution
