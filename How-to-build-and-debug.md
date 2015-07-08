@@ -1,20 +1,24 @@
 This project is build under VisualStudio Express 2013 for Desktop, you can download the tool on Microsoft.com for free.
 
 ### [How to Build]
-1. Clone the repository
+* Clone the repository
 ```
 git clone https://github.com/kkguo/apkshellext.git
 ```
-2. update submodule
+* update submodule
 ```
 cd apkshellext/ApkShellext2
 git submodule init
 git submodule update
 ```
-2. Start the project with VS express
-3. Create a key for yourself. see [MSDN](https://msdn.microsoft.com/en-us/library/6f05ezxy.aspx)
-4. Build the solution
-5. Go to bin/Debug, run install to register
+Or use one line command
+```
+git clone --recursive https://github.com/kkguo/apkshellext.git
+```
+* Start the project with VS express
+* Create a key for yourself. see [MSDN](https://msdn.microsoft.com/en-us/library/6f05ezxy.aspx)
+* Build the solution
+* Go to bin/Debug, run install to register
 
 ### [How to Debug]
 * Log, Using the diagnostics feature from [SharpShell](https://github.com/dwmkerr/sharpshell/wiki/Debugging-&-Diagnostics)
@@ -26,11 +30,18 @@ git submodule update
 * Stepping the register process, you need to manually change the debug option, as C# express is not officially supporting this (but actually it does work)
     * Close up VS express.
     * open ApkShellext2.csproj.user with a text editor.
-    * un-comment <StartAction> <StartProgram> <StartArguments>
+    * un-comment 
+``` 
+ <!-- Debug the registry process, please uncomment this part
+	<StartAction>Program</StartAction>
+	<StartProgram>C:\Windows\Microsoft.NET\Framework64\v4.0.30319\regasm.exe</StartProgram>
+    <StartWorkingDirectory>C:\Users\guojin\Documents\Brews\ApkShellext2\ApkShellext2\bin\Debug\</StartWorkingDirectory>
+    <StartArguments>/codebase apkshellext2.dll</StartArguments>  -->
+```
     * change the path according to your setting
     * Open VS express **as administrator**
     * set your break point
-    * Run. 
+    * Click Run button. 
 
 * Stepping the handlers
     * Build the whole project, if you cannot write into the dll, run restart_explorer.bat under bin/Debug
