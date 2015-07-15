@@ -1,6 +1,6 @@
 ### 1. Multi-language implementation.
 
-  Multi languages are supported, by applying .NET native globalization method.
+  Multi languages are supported, by applying .NET native globalization method with a little trick.
 
   All localize strings are defined in Resource file, by default, an English (en-US) resource ([Resources.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.resx)) is in use, alternative language strings are provided from additional resource file, such as [Resources.zh-CN.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.zh-CN.resx) or [Resources.it-IT.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.it-IT.resx), the language code (zh-CN/it-IT) is in the file name.
 
