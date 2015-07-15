@@ -6,7 +6,7 @@
 
   By default, additional culture resource generates satellites dll file. Like the resource above will generate zh-CN/ApkSHellext2.resources.dll besides ApkShellext2.dll. For keeping only one dll in the release, the satellites dll is added as a resource into the main dll. And it will be extracted and loaded on-the-fly. (see code). So that the build process need to do twice, the first time is for generate the satellites dll, the second time will include it into main dll. In Post-build event, the generated satellites dll is moved to resources folder.
 
-###2. Translate and add another language into the project
+###2. Translate and add the language into project
 
   * With Visual Studio (Express)
     - Clone the project
