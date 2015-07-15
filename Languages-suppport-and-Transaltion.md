@@ -26,7 +26,7 @@ But under this, the build process need to do twice if the resource file got upda
     - Download [Resources.resx](https://raw.githubusercontent.com/kkguo/apkshellext/ApkShellext2/ApkShellext2/Properties/Resources.resx)
     - Change filename with your language code, like Resources.zh-CN.resx or Resources.it-IT.resx, check [this Micorsoft page](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
     - Starting from [Line 121](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.resx#L121), looking for < data > tag, if the "name" attribute starting from "btn","menu","str", the < value >tag is the string you need translate.
-    - create an [issue](https://github.com/kkguo/apkshellext/issues), and upload your translation.
+    - create an [issue](https://github.com/kkguo/apkshellext/issues), and upload your translation. I will test it and update the release.
 
 Your name will be added into contributor list.
       
