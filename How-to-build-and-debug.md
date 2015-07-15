@@ -1,17 +1,17 @@
 This project is build under VisualStudio Express 2013 for Desktop, you can download the tool on Microsoft.com for free.
 
 ### [How to Build]
-* Clone the repository
+#### Clone the repository
 ```
 git clone https://github.com/kkguo/apkshellext.git
 ```
-* update submodule
+#### update submodule
 ```
 cd apkshellext/ApkShellext2
 git submodule init
 git submodule update
 ```
-Or use one line command
+#### Or use one line command
 ```
 git clone --recursive https://github.com/kkguo/apkshellext.git
 ```
@@ -19,6 +19,11 @@ git clone --recursive https://github.com/kkguo/apkshellext.git
 * Create a key for yourself. see [MSDN](https://msdn.microsoft.com/en-us/library/6f05ezxy.aspx)
 * Build the solution
 * Go to bin/Debug, run install to register
+
+#### If you are adding language resource
+* You need to run the build first time, and get the language resource dll under bin/debug/< lang-code >/ApkShellext2.resources.dll, create a new folder named as < lang-code > under Resources/ in your solution view and add the dll into that folder.
+* Set the property BuildOperation as "Embedded Resource".
+* Build the second time. The language will be included and enumerated automatically.
 
 ### [How to Debug]
 * Log, Using the diagnostics feature from [SharpShell](https://github.com/dwmkerr/sharpshell/wiki/Debugging-&-Diagnostics)
