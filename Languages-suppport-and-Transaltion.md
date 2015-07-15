@@ -15,7 +15,6 @@
     - Keep the string name, put your translate into the value section.
     - Build the project under debug mode, you will find a folder named as the language code generated under bin/debug/, move this folder to ApkShellext2/Resources folder, and add the folder in the solution view, and set the dll as a embedded resource in it's property.
     - if you want, you can move the folder automatically by [PostBuildEvent](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393)
-    - 
     - Send me a pull request.
    
 
