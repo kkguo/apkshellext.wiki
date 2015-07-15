@@ -24,6 +24,7 @@ git clone --recursive https://github.com/kkguo/apkshellext.git
 * You need to run the build first time, and get the language resource dll under bin/debug/< lang-code >/ApkShellext2.resources.dll, create a new folder named as < lang-code > under Resources/ in your solution view and add the dll into that folder.
 * Set the property BuildOperation as "Embedded Resource".
 * Build the second time. The language will be included and enumerated automatically.
+* Change the [PostBuildEvent](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393) so the dll will be updated after each build.
 
 ### [How to Debug]
 * Log, Using the diagnostics feature from [SharpShell](https://github.com/dwmkerr/sharpshell/wiki/Debugging-&-Diagnostics)
