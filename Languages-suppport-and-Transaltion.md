@@ -22,7 +22,7 @@
   * Or You can also work without Visual Studio, without git. 
     - Take your favorite text editor.
     - Download [Resources.resx](https://raw.githubusercontent.com/kkguo/apkshellext/ApkShellext2/ApkShellext2/Properties/Resources.resx)
-    - Change filename with your language code, like Resources.zh-CN.resx or Resources.ar-LB.resx, if you don't know what is language code, check [this](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx)
+    - Change filename with your language code, like Resources.zh-CN.resx or Resources.it-IT.resx, if you don't know what is language code, check [this](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx)
     - Starting from [Line 121](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.resx#L121), looking for < data > tag, if the "name" attribute starting from "btn","menu","str", the < value >tag is the string you need translate.
     - create an [issue](https://github.com/kkguo/apkshellext/issues), and upload your translation.
 
