@@ -4,4 +4,4 @@
 
 #####[Original GoogleCode site](https://code.google.com/p/apkshellext)
 
-#####[Multi Language and Translation](https://github.com/kkguo/apkshellext/wiki/Multi-language-and-Transaltion)
+#####[Multi Language and Translation](https://github.com/kkguo/apkshellext/wiki/Languages-suppport-and-Transaltion)
