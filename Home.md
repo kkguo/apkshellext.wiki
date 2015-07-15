@@ -1,5 +1,9 @@
 Latest Assembly version is 0.1.1.21825
 ## History
+#### [2015-July-15]
+* Add multiple language support
+* now support English / Chinese / Italian
+
 #### [2015-July-8]
 * Remove local code of SharpShell & SharpZipLib, Use submodule instead. Submodules pointing to my own fork.
 
