@@ -1,4 +1,4 @@
-Latest Assembly version is 0.1.
+Latest Assembly version is 0.1.5674.20068
 ## History
 #### [2015-July-15]
 * Add multiple language support
