@@ -3,3 +3,5 @@
 #####[How to Build & Debug](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug)
 
 #####[Original GoogleCode site](https://code.google.com/p/apkshellext)
+
+#####[Multi Language and Translation](https://github.com/kkguo/apkshellext/wiki/Multi-language-and-Transaltion)
