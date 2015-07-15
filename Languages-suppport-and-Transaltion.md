@@ -3,14 +3,18 @@
   Multi languages are supported, by applying .NET native globalization method with a little trick.
 
   All localize strings are defined in Resource file, by default, an English (en-US) resource ([Resources.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.resx)) is in use, alternative language strings are provided from additional resource file, such as [Resources.zh-CN.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.zh-CN.resx) or [Resources.it-IT.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.it-IT.resx), the language code (zh-CN/it-IT) is in the file name.
+   
+  Corresponding resource will be applied according to user's environment. So if you are using Chinese system, you will see Chinese menu by default.
 
-  Each additional culture resource generates satellites dll file, laying under < build >/< lang-code >/ApkSHellext2.resources.dll besides ApkShellext2.dll. I would like to release only one dll file instead of bunch of files, so I add some trick to put the satellites dll as a resource into the main dll. It will be extracted and loaded on-the-fly. (see [code](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Utility.cs#L93)). Under this situation, the build process need to do twice once the resource file get updated, the first time is for generating the satellites dll, the second time will include it into main dll. In [Post-build event](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393), the generated satellites dll is moved to resources folder.
+  Each additional culture resource generates satellites dll file, laying under < build >/< lang-code >/ApkSHellext2.resources.dll besides ApkShellext2.dll, Which is I cannot bear, I would like keep a lite and green release structure instead of bunch of files, so I put the satellites dll as a resource into the main dll and extract it out on-the-fly when needed. (see [code](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Utility.cs#L93)). 
+
+But under this, the build process need to do twice if the resource file got updated. The first time is for generating the satellites dll, the second time will include it into main dll. In [Post-build event](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393), the generated satellites dll is moved to resources folder.
 
 ###2. Translate and add the language into project
 
   * With Visual Studio (Express)
     - Clone the project
-    - Create a new resource file named as Resources.< your language code > .resx, if you don't know what is language code, check [this](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx)
+    - Create a new resource file named as Resources.< your language code > .resx, if you don't know what is language code, check [this page](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx)
     - Check the string table in Resources.resx, and translate the string with name start by "btn","menu","str"
     - Keep the string name, put your translate into the value section.
     - Build the project according to [Build](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug#if-you-are-adding-language-resource)    
