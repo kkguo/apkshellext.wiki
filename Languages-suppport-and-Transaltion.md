@@ -12,16 +12,16 @@ But under this, the build process need to do twice if the resource file got upda
 
 ###2. Translate and add the language into project
 
-  * With Visual Studio (Express)
+  * With Visual Studio (Express version is ok)
     - Clone the project
     - Create a new resource file named as Resources.< your language code > .resx, check [this Microsoft page] (https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
     - Check the string table in Resources.resx, and translate the string with name start by "btn","menu","str"
     - Keep the string name, put your translate into the value section.
-    - Build the project according to [Build](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug#if-you-are-adding-language-resource)    
+    - Build the project according to [Build wiki](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug#if-you-are-adding-language-resource) to test your language
     - Send me a pull request.
    
 
-  * Or You can also work without Visual Studio, without git. 
+  * Or You can also do it without Visual Studio, without git. 
     - Take your favorite text editor.
     - Download [Resources.resx](https://raw.githubusercontent.com/kkguo/apkshellext/ApkShellext2/ApkShellext2/Properties/Resources.resx)
     - Change filename with your language code, like Resources.zh-CN.resx or Resources.it-IT.resx, check [this Micorsoft page](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
