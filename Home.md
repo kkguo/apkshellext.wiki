@@ -1,5 +1,8 @@
 Latest Assembly version is 0.1.5674.20068
 ## History
+#### [2015-July-17]
+* Add Ios app icon support (beta), ask me about how to enable it.
+
 #### [2015-July-15]
 * Add multiple language support
 * now support English / Chinese / Italian
