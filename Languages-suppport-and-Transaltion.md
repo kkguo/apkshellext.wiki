@@ -11,7 +11,9 @@
 But under this, the build process need to do twice if the resource file got updated. The first time is for generating the satellites dll, the second time will include it into main dll. In [Post-build event](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393), the generated satellites dll is moved to resources folder.
 
 ###2. Translate and add the language into project
-
+  * Goto [Transifex](https://www.transifex.com/projects/p/apkshellext/)
+    - Pick your language or add your language
+    - Follow the translation instruction
   * With Visual Studio (Express version is ok)
     - Clone the project
     - Create a new resource file named as Resources.< your language code > .resx, check [this Microsoft page] (https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
