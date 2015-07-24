@@ -1,1 +1,0 @@
-[Original GoogleCode site](https://code.google.com/p/apkshellext)
