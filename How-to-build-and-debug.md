@@ -20,11 +20,13 @@ git clone --recursive https://github.com/kkguo/apkshellext.git
 * Build the solution
 * Go to bin/Debug, run install to register
 
-#### If you are adding language resource
-* You need to run the build first time, and get the language resource dll under bin/debug/< lang-code >/ApkShellext2.resources.dll, create a new folder named as < lang-code > under Resources/ in your solution view and add the dll into that folder.
+#### [Build with new language]
+  * Download the translation from http://translate.apkshellext.com, it will be a resx file named as Resources.< your language code > .resx, The language code is defined as [this Microsoft page] (https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
+  * Add the resx file into the Properties folder in Visual studio (VS).
+  * Run debug build for one time, and you will get the language resource dll under bin/debug/< lang-code >/ApkShellext2.resources.dll, create a new folder named as < lang-code > under Resources/ in VS Solution view and move the dll into that folder.
 * Set the property BuildOperation as "Embedded Resource".
 * Build the second time. The language will be included and enumerated automatically.
-* Change the [PostBuildEvent](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393) so the dll will be updated after each build.
+* Update the [PostBuildEvent](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393) with the move command, so the dll will be updated automatically after each build.
 
 ### [How to Debug]
 * Log, Using the diagnostics feature from [SharpShell](https://github.com/dwmkerr/sharpshell/wiki/Debugging-&-Diagnostics)
