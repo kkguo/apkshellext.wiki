@@ -1,6 +1,12 @@
-### 1. Multi-language implementation.
+### 1. Translate
+  * Goto http://translate.apkshellext.com
+    - It will lead to translation project on [Crowdin.com](http://crowdin.com/project/apkshellext)
+    - Pick your language or add your language
+    - Follow the translation instruction
 
-  Multi languages are supported, by applying .NET native globalization method with a little trick.
+### 2. How the Multi-language implemented.
+
+  Multi languages are supported, by applying .NET native globalization flow with a little trick.
 
   All localize strings are defined in Resource file, by default, an English (en-US) resource ([Resources.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.resx)) is in use, alternative language strings are provided from additional resource file, such as [Resources.zh-CN.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.zh-CN.resx) or [Resources.it-IT.resx](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.it-IT.resx), the language code (zh-CN/it-IT) is in the file name.
    
@@ -10,18 +16,8 @@
 
 But under this, the build process need to do twice if the resource file got updated. The first time is for generating the satellites dll, the second time will include it into main dll. In [Post-build event](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393), the generated satellites dll is moved to resources folder.
 
-### 2. Translate
-  * Goto http://translate.apkshellext.com
-    - It will lead to translation project on [Crowdin.com](http://crowdin.com/project/apkshellext)
-    - Pick your language or add your language
-    - Follow the translation instruction
+### 3. [Build with the new language](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug#build-with-new-language)
 
-### 3. Build with the new language
-  * Clone the project
-  * Download the translation from http://translate.apkshellext.com, it will be a resx file named as Resources.< your language code > .resx, The language code is defined as [this Microsoft page] (https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
-  * Add the resource into the Properties folder in Visual studio.
-  * Build the project according to [Build wiki](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug#if-you-are-adding-language-resource) to test your language.
-  * You should see your language in Preferences window.
-
-Please let me know if you don't want your name and email appear on the website as contributor.
+---------------------
+Please let me know if you DONOT want your name and email appear on the website as contributor.
       
