@@ -10,25 +10,18 @@
 
 But under this, the build process need to do twice if the resource file got updated. The first time is for generating the satellites dll, the second time will include it into main dll. In [Post-build event](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/ApkShellext2.csproj#L393), the generated satellites dll is moved to resources folder.
 
-###2. Translate and add the language into project
-  * Goto [Transifex](https://www.transifex.com/projects/p/apkshellext/)
+### 2. Translate
+  * Goto http://translate.apkshellext.com
+    - It will lead to translation project on [Crowdin.com](http://crowdin.com/project/apkshellext)
     - Pick your language or add your language
     - Follow the translation instruction
-  * With Visual Studio (Express version is ok)
-    - Clone the project
-    - Create a new resource file named as Resources.< your language code > .resx, check [this Microsoft page] (https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
-    - Check the string table in Resources.resx, and translate the string with name start by "btn","menu","str"
-    - Keep the string name, put your translate into the value section.
-    - Build the project according to [Build wiki](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug#if-you-are-adding-language-resource) to test your language
-    - Send me a pull request.
-   
 
-  * Or You can also do it without Visual Studio, without git. 
-    - Take your favorite text editor.
-    - Download [Resources.resx](https://raw.githubusercontent.com/kkguo/apkshellext/ApkShellext2/ApkShellext2/Properties/Resources.resx)
-    - Change filename with your language code, like Resources.zh-CN.resx or Resources.it-IT.resx, check [this Micorsoft page](https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
-    - Starting from [Line 121](https://github.com/kkguo/apkshellext/blob/ApkShellext2/ApkShellext2/Properties/Resources.resx#L121), looking for < data > tag, if the "name" attribute starting from "btn","menu","str", the < value >tag is the string you need translate.
-    - create an [issue](https://github.com/kkguo/apkshellext/issues), and upload your translation. I will test it and update the release.
+### 3. Build with the new language
+  * Clone the project
+  * Download the translation from http://translate.apkshellext.com, it will be a resx file named as Resources.< your language code > .resx, The language code is defined as [this Microsoft page] (https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx) for your language code.
+  * Add the resource into the Properties folder in Visual studio.
+  * Build the project according to [Build wiki](https://github.com/kkguo/apkshellext/wiki/How-to-build-and-debug#if-you-are-adding-language-resource) to test your language.
+  * You should see your language in Preferences window.
 
-Your name will be added into contributor list.
+Please let me know if you don't want your name and email appear on the website as contributor.
       
