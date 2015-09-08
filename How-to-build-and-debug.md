@@ -16,6 +16,7 @@ git submodule update
 git clone --recursive https://github.com/kkguo/apkshellext.git
 ```
 * Start the project with VS express
+* if you see file missing here, remove it from project file list, should be ok without those files.
 * Create a key for yourself. see [MSDN](https://msdn.microsoft.com/en-us/library/6f05ezxy.aspx)
 * Build the solution
 * Go to bin/Debug, run install to register
