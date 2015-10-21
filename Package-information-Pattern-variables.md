@@ -10,3 +10,16 @@ Following is the list of supporting variables, you could use for Infotip and ren
 |%OS%|Android / iOS / Windows|
 |%FileSize%|File size|
 |%LastModify%| Last modify date|
+
+Example:
+```
+Info Tip Pattern:
+%AppName%
+%Package%
+Version: %Version% %Revision%
+```
+
+```
+Rename Pattern:
+%Publisher%_%AppName%_%Version%_%Revision%
+```
