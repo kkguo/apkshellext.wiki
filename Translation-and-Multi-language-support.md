@@ -3,6 +3,7 @@
     - It will lead to translation project on [Crowdin.com](http://crowdin.com/project/apkshellext)
     - Pick your language or add your language
     - Follow the translation instruction
+    - Please contact me for promotion to profreader, then you can prove on your own.
 
 ### 2. How the Multi-language implemented.
 
