@@ -10,6 +10,7 @@ Following is the list of supporting variables, you could use for Infotip and ren
 |%OS%|Android / iOS / Windows| "Android" | "iOS" | "Windows" |
 |%FileSize%|File size, count by Mega bytes| 
 |%LastModify%| Last modify date |
+|%Debuggable%| Only works for apk files, if the package is a debug version, will get "Debug", otherwise will get "Release"
 
 Example:
 ```
