@@ -10,17 +10,18 @@ Following is the list of supporting variables, you could use for Infotip and ren
 |%OS%|Android / iOS / Windows| "Android" | "iOS" | "Windows" |
 |%FileSize%|File size, count by Mega bytes| 
 |%LastModify%| Last modify date |
-|%Debuggable%| App is debug version or not | "Debug" or "Release" | | |
+|%Debuggable%| App is debug version or not | (Application.Debuggable == "true")?"Debug" : "Release" | | |
 
 Example:
-```
+
 Info Tip Pattern:
+```
 This is %AppName%
 Package name is %Package%
 and the Version is : %Version%, Revsion is %Revision%
 ```
 
-```
 Rename Pattern:
+```
 %Publisher%_%AppName%_%Version%_%Revision%
 ```
