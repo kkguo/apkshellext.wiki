@@ -8,7 +8,7 @@ Before raise an issue, please check following list of FAQ and potential solution
      "%SYSTEMROOT%\system32\cacls.exe" "%SYSTEMROOT%\system32\config\system"
      this will check for permission.
    * after install, sometimes a full restart will resolve issue.
-   * create a system summary and report
+   * create a system summary and enclosed in raising issue.
 
      `howto: "WIN"+"R", run msinfo32.exe, select "System Summary"->File->Export.`
 
@@ -20,7 +20,7 @@ Before raise an issue, please check following list of FAQ and potential solution
 
 ### 3. Renaming is not working
    * again, only one file has issue or all the files have issue?
-   * report the file.
+   * you may want to indicate the name of the app, or enclose the app package file in the raising issue.
 
 ### 4. Context menu doesn't work
    * does the icon show?
