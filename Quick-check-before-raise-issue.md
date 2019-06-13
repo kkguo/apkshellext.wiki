@@ -3,6 +3,9 @@ This project is far from perfect, and a lot of issues related to your system and
 Before raise an issue, please check following list of FAQ and potential solutions.
 
 ### 1. General install issue:
+   * Check if you have .NET 4.5 installed
+  
+     _Looks like WinXP only support upto 4.0, so WINXP is not supported anymore, it mainly because one of referenced library relies 4.5. I may consider to support 4.0 if high demand available._
    * if install.bat doesn't run, try "run as admin" first.
    * if error happen during install.bat, try run following command in a "cmd" console and report the result:
      "%SYSTEMROOT%\system32\cacls.exe" "%SYSTEMROOT%\system32\config\system"
