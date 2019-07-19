@@ -11,6 +11,7 @@ Following is the list of supporting variables, you could use for Infotip and ren
 |%FileSize%|File size, count by Mega bytes| 
 |%LastModify%| Last modify date |
 |%Debuggable%| App is debug version or not | (Application.Debuggable == "true")?"Debug" : "Release" | | |
+|%Attr(<TagPath>,<Attribute>)%| Attribute in androidmanifest.xml | | |
 
 Example:
 
@@ -19,6 +20,7 @@ Info Tip Pattern:
 This is %AppName%
 Package name is %Package%
 and the Version is : %Version%, Revsion is %Revision%
+minSdkVersion: %Attr(manifest/uses-sdk,minSdkVersion)%
 ```
 
 Rename Pattern:
