@@ -1,9 +1,9 @@
 ### 1. Icon handler and menuHandler doesn't work after making file type association by "open with..." menu.
      1) open regedit by "Win+R"     
-     2) remove key HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts.apk
+     2) remove key HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.apk
 ### 2. Doesn't work at .appx on windows10.
       1) same as above, but the key is:
-         HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts.appx
+         HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.appx
 
 ### 3. If you have a customized "Open" operation, it will disables icon and menu.
       1) remove your "Open" association by like above
